@@ -1,0 +1,4 @@
+# 모두 선택 의존성입니다. scripts/ 는 표준 라이브러리만으로도 동작합니다.
+anthropic>=0.40
+openai>=1.50
+pypdf>=5.0        # check_proposal.py 의 PDF 페이지 수 검사

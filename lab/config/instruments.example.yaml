@@ -1,0 +1,12 @@
+# 실제 값은 instruments.yaml 로 복사 (gitignore 대상). 토큰·비밀번호는 넣지 않음.
+instruments:
+  demo_reactor:
+    driver: lab.drivers.demo_instrument:DemoReactor
+    connection: {type: dummy}
+  # hplc_1:
+  #   driver: lab.drivers.hplc:Agilent1260
+  #   connection: {type: tcp, host: 192.168.1.50, port: 5000}
+notify:
+  channel: slack        # slack | telegram | discord
+  target: "#lab-auto"
+  escalate_to: ["@ak"]

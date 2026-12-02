@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pdf
+!proposals/*/call.pdf
+lab/data/
+lab/eln/entries/*.jsonl
+*.log
+.DS_Store
+instruments.yaml
+lab/orchestration/state/queue.json

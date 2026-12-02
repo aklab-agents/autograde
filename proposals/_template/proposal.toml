@@ -1,0 +1,42 @@
+# scripts/check_proposal.py 설정
+name = "PROPOSAL_NAME"
+agency = "NSF"            # NSF | NIH | NRF | other
+deadline = "2027-01-15"
+
+[limits]
+# 마크다운 기준 단어 수 제한 (영어). 0 이면 검사 안 함.
+max_words_total = 0
+# PDF가 있으면 페이지 수 검사 (pypdf 필요). 0 이면 검사 안 함.
+max_pages_pdf = 15
+pdf_file = "proposal.pdf"
+
+# 섹션별 제한. 섹션 제목은 proposal.md 의 '## ' 헤더와 정확히 일치해야 함.
+[[sections]]
+title = "Specific Aims"
+required = true
+max_words = 500
+
+[[sections]]
+title = "Significance"
+required = true
+max_words = 1200
+
+[[sections]]
+title = "Innovation"
+required = true
+max_words = 600
+
+[[sections]]
+title = "Approach"
+required = true
+max_words = 4000
+
+[[sections]]
+title = "Timeline"
+required = true
+max_words = 400
+
+[[sections]]
+title = "Broader Impacts"
+required = false
+max_words = 800

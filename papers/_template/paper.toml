@@ -1,0 +1,26 @@
+name = "PAPER_NAME"
+journal = ""
+[limits]
+max_words_total = 4500
+max_pages_pdf = 0
+pdf_file = "draft.pdf"
+[[sections]]
+title = "Abstract"
+required = true
+max_words = 250
+[[sections]]
+title = "Introduction"
+required = true
+max_words = 1000
+[[sections]]
+title = "Results"
+required = true
+max_words = 0
+[[sections]]
+title = "Discussion"
+required = true
+max_words = 1200
+[[sections]]
+title = "Methods"
+required = true
+max_words = 0
